@@ -1,0 +1,2 @@
+seed,final_batch_total_loss,final_batch_data_loss,final_full_mae,final_full_mse,min_full_mae,min_full_mse,final_grad_norm,max_grad_norm,min_grad_norm,stopped_epoch,stopped_time,plateau_detected,plateau_epoch,plateau_time,plateau_best_epoch,plateau_best_metric,best_epoch,best_metric,early_stopped
+1234,0.22016688218631128,0.22016688218631128,0.8309194863239712,1.4304950475832734,0.8309194863239712,1.4304950475832734,0.20059795580819204,9636.784581402808,0.002555990554564909,50000,70381.4889998436,true,1907,873.6779999732971,907,0.938025650491182,46921,0.8309194863239712,false

@@ -1,0 +1,2 @@
+seed,lambda_j,lambda_k,solver_retcode,final_nfe,final_step_count,final_naccept,final_nreject,mean_full_nfe_over_training,max_full_nfe_over_training,mean_full_step_count_over_training,max_full_step_count_over_training,diverged
+1234,1.0e-5,1.0e-5,Success,1737,289,268,21,561.39206,5595,92.24642,932,false

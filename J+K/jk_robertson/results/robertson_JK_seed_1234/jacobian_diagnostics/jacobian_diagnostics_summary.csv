@@ -1,0 +1,2 @@
+seed,jacobian_regularization,mean_jacobian_max_real_eig,max_jacobian_max_real_eig,min_jacobian_max_real_eig,mean_jacobian_spectral_radius,max_jacobian_spectral_radius,min_jacobian_spectral_radius,positive_max_real_eig_count
+1234,2.9095411812703594e-8,6.299280663234658e-9,1.8711056913289607e-7,-4.452647674194462e-21,7.771228814933258e-5,0.001234523240387919,1.1340830115738653e-7,40

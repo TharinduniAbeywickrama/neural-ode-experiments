@@ -1,0 +1,2 @@
+seed,learning_rate,lambda_j,lambda_k,final_data_loss,final_total_loss,final_jacobian_regularization,final_kinetic_regularization,final_weighted_jacobian,final_weighted_kinetic
+1234,0.005,1.0e-5,1.0e-5,0.14595302174062508,0.14639279652812778,29.038955265652,14.938523484617638,0.00029038955265652,0.0001493852348461764

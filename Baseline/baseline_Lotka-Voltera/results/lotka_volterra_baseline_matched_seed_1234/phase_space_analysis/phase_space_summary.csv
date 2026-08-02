@@ -1,0 +1,2 @@
+seed,phase_mae,phase_rmse,mean_orbit_radius_error,max_orbit_radius_error,mean_invariant_error,max_invariant_error,equilibrium_x,equilibrium_y
+1234,1.2710371432679168,1.6914461549711084,0.5564068380847393,1.76734074459649,0.5139261827205601,1.340553399750564,3.0,1.5

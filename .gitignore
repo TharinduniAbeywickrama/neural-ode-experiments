@@ -1,0 +1,26 @@
+# Julia generated files
+*.ji
+
+# Julia package/development folders
+.julia/
+deps/
+build/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*~
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Julia coverage files
+*.cov
+*.mem

@@ -1,0 +1,2 @@
+seed,jacobian_frobenius_diagnostic,mean_jacobian_max_real_eig,max_jacobian_max_real_eig,min_jacobian_max_real_eig,mean_jacobian_spectral_radius,max_jacobian_spectral_radius,min_jacobian_spectral_radius,positive_max_real_eig_count
+1234,1.9946650806680586e-8,2.6278900099740463e-8,4.260051408479492e-8,-2.9688184564798856e-15,4.9712645166921183e-5,0.0007823646910157184,1.2009160227311786e-9,45

@@ -1,0 +1,2 @@
+seed,solver_retcode,final_nfe,final_step_count,final_naccept,final_nreject,mean_full_nfe_over_training,max_full_nfe_over_training,mean_full_step_count_over_training,max_full_step_count_over_training,diverged
+1234,Success,327,54,49,5,299.9135,381,49.482,63,false
